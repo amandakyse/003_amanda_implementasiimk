@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact Us | Vousme Jewelry</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Poppins', sans-serif;
+      color:#2d2d2d;
+      min-height:100vh;
+
+      /* BACKGROUND IMAGE */
+      background-image:url('img/contact.jpg');
+      background-size:cover;
+      background-position:center;
+      background-repeat:no-repeat;
+      background-attachment:fixed;
+    }
+
+    /* ===== OVERLAY ===== */
+
+    .overlay{
+      background:rgba(255,255,255,0.78);
+      min-height:100vh;
+    }
+
+    /* ===== NAVBAR ===== */
+
+    header{
+      width:100%;
+      background:#e7dfd9;
+      padding:20px 60px;
+      position:fixed;
+      top:0;
+      z-index:1000;
+      box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      font-size:55px;
+      font-family:'Cormorant Garamond', serif;
+      color:#4b372f;
+      font-weight:400;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:25px;
+      list-style:none;
+    }
+
+    .nav-links a{
+      text-decoration:none;
+      color:#2d2d2d;
+      font-size:22px;
+      font-family:'Cormorant Garamond', serif;
+      transition:0.3s;
+    }
+
+    .nav-links a:hover{
+      color:#7a5c4f;
+    }
+
+    .active{
+      color:#7a5c4f;
+      font-weight:600;
+    }
+
+    /* ===== CONTACT ===== */
+
+    .contact-section{
+      padding:180px 70px 80px;
+      display:flex;
+      justify-content:center;
+    }
+
+    .contact-box{
+      width:100%;
+      max-width:850px;
+      background:rgba(255,255,255,0.88);
+      padding:55px;
+      border-radius:35px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.08);
+      backdrop-filter:blur(5px);
+    }
+
+    .contact-section h1{
+      font-size:65px;
+      font-family:'Cormorant Garamond', serif;
+      color:#3d2c25;
+      margin-bottom:10px;
+      font-weight:600;
+      line-height:1.1;
+    }
+
+    .contact-section h2{
+      font-size:38px;
+      font-family:'Cormorant Garamond', serif;
+      margin-bottom:40px;
+      color:#7a5c4f;
+      font-weight:500;
+    }
+
+    .contact-info{
+      margin-bottom:45px;
+    }
+
+    .contact-info p{
+      font-size:19px;
+      line-height:2.1;
+      color:#333;
+      font-weight:300;
+    }
+
+    .contact-info span{
+      font-weight:500;
+      color:#2d2d2d;
+    }
+
+    .location-title{
+      font-size:36px;
+      font-family:'Cormorant Garamond', serif;
+      margin-bottom:18px;
+      color:#4b372f;
+      font-weight:600;
+    }
+
+    .open-time{
+      margin-top:20px;
+      font-size:18px;
+    }
+
+    .stay{
+      margin-top:45px;
+      padding-top:30px;
+      border-top:1px solid #d8cfc8;
+    }
+
+    .stay h3{
+      font-size:36px;
+      font-family:'Cormorant Garamond', serif;
+      margin-bottom:12px;
+      color:#4b372f;
+      font-weight:600;
+    }
+
+    .stay p{
+      font-size:18px;
+      line-height:2;
+      color:#444;
+      font-weight:300;
+    }
+
+    /* ===== RESPONSIVE ===== */
+
+    @media(max-width:1000px){
+
+      header{
+        padding:20px 30px;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:20px;
+      }
+
+      .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+
+      .logo{
+        font-size:45px;
+      }
+
+      .contact-section{
+        padding:220px 25px 60px;
+      }
+
+      .contact-box{
+        padding:35px;
+      }
+
+      .contact-section h1{
+        font-size:48px;
+      }
+
+      .contact-section h2{
+        font-size:30px;
+      }
+
+    }
+
+    @media(max-width:600px){
+
+      .contact-section h1{
+        font-size:40px;
+      }
+
+      .contact-section h2{
+        font-size:26px;
+      }
+
+      .location-title,
+      .stay h3{
+        font-size:28px;
+      }
+
+      .contact-info p,
+      .stay p{
+        font-size:16px;
+      }
+
+      .contact-box{
+        padding:25px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="overlay">
+
+    <!-- NAVBAR -->
+
+    <header>
+
+      <nav>
+
+        <div class="logo">Vousme Jewelry</div>
+
+        <ul class="nav-links">
+
+          <li><a href="index.html">Home</a></li>
+
+          <li><a href="bestseller.html">Best Seller</a></li>
+
+          <li><a href="bracelets.html">Bracelets</a></li>
+
+          <li><a href="rings.html">Rings</a></li>
+
+          <li><a href="necklaces.html">Necklaces</a></li>
+
+          <li><a href="earrings.html">Earrings</a></li>
+
+          <li><a href="about.html">About Us</a></li>
+
+          <li><a href="contact.html" class="active">Contact Us</a></li>
+
+        </ul>
+
+      </nav>
+
+    </header>
+
+    <!-- CONTACT -->
+
+    <section class="contact-section">
+
+      <div class="contact-box">
+
+        <h1>We’d Love to Hear From You</h1>
+
+        <h2>Get in Touch</h2>
+
+        <div class="contact-info">
+
+          <p>📱 <span>WhatsApp:</span> +62 812-2456-1175</p>
+
+          <p>📸 <span>Instagram:</span> @vousme.jewelry</p>
+
+          <p>🎵 <span>TikTok:</span> @vousme.jewelry</p>
+
+          <p>📩 <span>Email:</span> vousmejewelry@gmail.com</p>
+
+        </div>
+
+        <!-- LOCATION -->
+
+        <div>
+
+          <h3 class="location-title">Store Location</h3>
+
+          <div class="contact-info">
+
+            <p>
+              📍 18 Spring Street, SoHo <br>
+              New York, NY 10012 <br>
+              United States
+            </p>
+
+            <p class="open-time">
+              🕘 Open Daily: 09.00 – 21.00
+            </p>
+
+          </div>
+
+        </div>
+
+        <!-- STAY CONNECTED -->
+
+        <div class="stay">
+
+          <h3>Stay Connected</h3>
+
+          <p>
+            Follow us on social media for the latest collections,
+            jewelry inspirations, exclusive offers, and new luxury
+            arrivals from Vousme Jewelry.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </div>
+
+</body>
+</html>

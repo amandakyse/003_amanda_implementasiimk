@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About Us | Vousme Jewelry</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Poppins', sans-serif;
+      background:#f5f3f1;
+      color:#2d2d2d;
+    }
+
+    /* ===== NAVBAR ===== */
+
+    header{
+      width:100%;
+      background:#e7dfd9;
+      padding:20px 60px;
+      position:fixed;
+      top:0;
+      z-index:1000;
+      box-shadow:0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      font-size:55px;
+      font-family:'Cormorant Garamond', serif;
+      color:#4b372f;
+      font-weight:400;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:25px;
+      list-style:none;
+    }
+
+    .nav-links a{
+      text-decoration:none;
+      color:#2d2d2d;
+      font-size:22px;
+      font-family:'Cormorant Garamond', serif;
+      transition:0.3s;
+    }
+
+    .nav-links a:hover{
+      color:#7a5c4f;
+    }
+
+    .active{
+      color:#7a5c4f;
+      font-weight:600;
+    }
+
+    /* ===== ABOUT ===== */
+
+    .about-section{
+      padding:170px 70px 80px;
+    }
+
+    .about-container{
+      display:grid;
+      grid-template-columns:1fr 420px;
+      gap:60px;
+      align-items:center;
+    }
+
+    .about-text{
+      background:white;
+      padding:45px;
+      border-radius:30px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    }
+
+    .about-text h2{
+      font-size:75px;
+      font-family:'Cormorant Garamond', serif;
+      color:#4b372f;
+      margin-bottom:25px;
+      font-weight:500;
+      line-height:1.1;
+    }
+
+    .about-text p{
+      font-size:18px;
+      line-height:2;
+      text-align:justify;
+      color:#555;
+      margin-bottom:28px;
+      letter-spacing:0.3px;
+      font-weight:300;
+    }
+
+    .about-text span{
+      font-weight:600;
+      color:#4b372f;
+    }
+
+    .about-image img{
+      width:100%;
+      height:680px;
+      object-fit:cover;
+      border-radius:30px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.10);
+    }
+
+    /* ===== RESPONSIVE ===== */
+
+    @media(max-width:1100px){
+
+      .about-container{
+        grid-template-columns:1fr;
+      }
+
+      .about-image img{
+        height:550px;
+      }
+
+    }
+
+    @media(max-width:992px){
+
+      header{
+        padding:20px;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:20px;
+      }
+
+      .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+
+      .logo{
+        font-size:45px;
+      }
+
+      .about-section{
+        padding:190px 25px 60px;
+      }
+
+      .about-text{
+        padding:30px;
+      }
+
+      .about-text h2{
+        font-size:50px;
+      }
+
+      .about-text p{
+        font-size:17px;
+      }
+
+    }
+
+    @media(max-width:600px){
+
+      .about-text h2{
+        font-size:42px;
+      }
+
+      .about-image img{
+        height:420px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <header>
+
+    <nav>
+
+      <div class="logo">Vousme Jewelry</div>
+
+      <ul class="nav-links">
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="bestseller.html">Best Seller</a></li>
+
+        <li><a href="bracelets.html">Bracelets</a></li>
+
+        <li><a href="rings.html">Rings</a></li>
+
+        <li><a href="necklaces.html">Necklaces</a></li>
+
+        <li><a href="earrings.html">Earrings</a></li>
+
+        <li><a href="about.html" class="active">About Us</a></li>
+
+        <li><a href="contact.html">Contact Us</a></li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- ABOUT US -->
+
+  <section class="about-section">
+
+    <div class="about-container">
+
+      <!-- TEXT -->
+
+      <div class="about-text">
+
+        <h2>About Vousme Jewelry</h2>
+
+        <p>
+          Vousme Jewelry menghadirkan koleksi perhiasan premium
+          yang dibuat menggunakan
+          <span>emas 18K</span>,
+          <span>white gold</span>,
+          dan detail
+          <span>crystal zirconia</span>
+          berkualitas tinggi untuk menciptakan tampilan elegan,
+          modern, dan mewah yang melengkapi gaya wanita masa kini.
+        </p>
+
+        <p>
+          Setiap koleksi seperti
+          <span>bracelets</span>,
+          <span>rings</span>,
+          <span>necklaces</span>,
+          dan
+          <span>earrings</span>
+          dirancang dengan finishing glossy dan desain timeless
+          yang nyaman digunakan sehari-hari. Material premium
+          dipilih dengan detail presisi sehingga menghasilkan
+          kilau luxury, tahan lama, dan memberikan kesan feminin
+          dalam setiap penampilan.
+        </p>
+
+      </div>
+
+      <!-- IMAGE -->
+
+      <div class="about-image">
+
+        <img src="img/halaman.jpg" alt="About Vousme Jewelry">
+
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
